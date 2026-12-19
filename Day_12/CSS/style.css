@@ -1,0 +1,38 @@
+/*font links*/
+body {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem;
+  line-height: 1.6;
+  fallback: sans-serif;
+}
+h1,h2,h3 {font-family: "Poppins", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+  fallback: sans-serif;
+}
+
+#main { background-color: pink;}
+section {background-color: cadetblue;}
+header { background-color: lightblue}
+body { background-color: #f4f7fb; }
+h1, h2, h3 { color: #0b2a6b; }
+.card { background-color: skyblue; }
+#main-title { text-transform: uppercase; }
+footer {background-color: blue}
+nav a { text-decoration: none; }
+
+b { color: green}
+
+.one { text-align: center;
+  }
+.hero { background-image: url("../images/landscape.jpg")!important;
+  background-size: cover;
+  position: center;
+  color: white;
+      }
